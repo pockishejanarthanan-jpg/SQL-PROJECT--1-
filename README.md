@@ -1,2 +1,7 @@
 # SQL-PROJECT--1-
 SQL project demonstrating database design, data manipulation, and analysis using structured datasets. Applied joins, aggregations, subqueries, and window functions to extract insights such as salary trends, employee ranking, and department-wise analysis, showcasing strong SQL fundamentals
+This project demonstrates practical application of SQL for database design, data management, and analytical querying using structured datasets such as Employees, Departments, Sales, Product Inventory, and Attendance. The project involves creating a relational database with properly defined tables, implementing constraints like Primary Key, Foreign Key, UNIQUE, and CHECK to ensure data integrity.
+
+Various SQL operations were performed, including data insertion, updating, and deletion, along with schema modifications using DDL commands. Analytical queries were executed using filtering, sorting, joins, aggregations, subqueries, and window functions. Key insights were derived such as identifying top-performing employees, analyzing salary distributions, comparing individual salaries with averages, and evaluating department-wise employee counts.
+
+Advanced SQL concepts like RANK, ROW_NUMBER, and LAG functions were applied to perform ranking and trend analysis. The project reflects strong foundational knowledge of SQL and the ability to handle real-world data scenarios, making it suitable for data analysis and reporting tasks.
